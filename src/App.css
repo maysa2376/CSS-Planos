@@ -1,0 +1,47 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+
+.tabela-precos {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 30px;
+}
+
+.plano {
+  border-radius: 10px;
+  border: solid 1px black;
+  width: 250px;
+  color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; 
+  padding: 20px;
+}
+
+.plano p {
+  font-weight: bold;
+
+}
+.plano ul {
+  padding: 0;
+  margin: 0;
+}
+
+.plano li {
+  list-style-type: none;
+  text-align: center;
+}
+
+.plano-preco, .plano-caracteristicas, .plano-titulo {
+  text-align: center;
+}
+button{
+  padding: 10px 20px 10px 20px;
+  margin: 30px;
+  background-color: rgb(77, 91, 218);
+}
